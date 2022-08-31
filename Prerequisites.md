@@ -47,15 +47,15 @@ The admin role must be `Adm`
 
 To manage students they must have the role corresponding to their promotion. <br/>
 Here are the promotions that RADAGAST can read:
-* `MSC`
-* `Web@c`
-* `Cod@c`
-* `Tech1`
-* `Tech2`
-* `Tech3`
-* `Tech4`
-* `Tech5`
-* `Alumni`
+* `MSC`: PréMSC - MSC Pro 1 & 2
+* `Web@c`: Web@cademie
+* `Cod@c`: Coding Academy (Code & Go - Dev & Go - Data & Go)
+* `Tech1`: Tech 1
+* `Tech2`: Tech 2
+* `Tech3`: Tech 3
+* `Tech4`: Tech 4
+* `Tech5`: Tech 5
+* `Alumni`: Alumni
 
 ![students-roles](https://user-images.githubusercontent.com/32619823/187613437-c8dc33ee-f400-4828-a54d-3fa21e6de907.png)
 
