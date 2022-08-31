@@ -11,4 +11,5 @@ You can still use it for your personal server (but most of the commands won't be
 Radagast Bot need Administrator permissions. You can invite it with this link :
 [RADAGAST](https://discord.com/api/oauth2/authorize?client_id=1011512703992483840&permissions=8&scope=bot)
 
-**No data is collected and saved. The application is serverless.**
+* **No data is collected and saved. The application is serverless.**
+* **The bot is exclusively in French.**
